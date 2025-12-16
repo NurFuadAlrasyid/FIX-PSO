@@ -1,0 +1,27 @@
+{
+  "timestamp": "2025-12-17T03:56:49.542131",
+  "system": {
+    "location": "Makassar, Indonesia",
+    "latitude": -5.135,
+    "longitude": 119.423,
+    "pv_modules": 100,
+    "pv_capacity_per_module_wp": 550,
+    "total_dc_power_w": 55000,
+    "total_area_m2": 288,
+    "inverter": "Canadian Solar 40kW"
+  },
+  "optimization": {
+    "algorithm": "Particle Swarm Optimization",
+    "n_particles": 30,
+    "n_iterations": 100,
+    "c1": 1.5,
+    "c2": 1.5
+  },
+  "results": {
+    "tilt_optimal_degrees": 5.13499991717179,
+    "azimuth_optimal_degrees": 0.0,
+    "annual_energy_kwh": 80844.8256,
+    "energy_per_m2_kwh_per_year": 280.71119999999996,
+    "energy_per_kw_kwh_per_year": 1469.90592
+  }
+}
